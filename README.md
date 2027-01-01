@@ -18,11 +18,6 @@
 - **前端与跨端**：`React 19` · `Vite` · `Tailwind CSS` · `PWA` · `Android (Kotlin)` · `Windows (.NET)`
 - **后端与网络**：`Supabase` · `Cloudflare Pages` · `WebSocket / TLS` · `Tailscale` · `Caddy`
 
-### 近期探索
-
-- 边缘嵌入式视觉（ESP32-S3 / ESP-DL 轻量级目标与人脸检测）
-- 本地桌面 AI 助理与多 Agent 自动化工程实践
-
 ### 联系方式
 
 - Email：[perrylucien666@gmail.com](mailto:perrylucien666@gmail.com)
@@ -48,11 +43,6 @@ Developer focused on **Multi-Agent AI Systems, Full-Stack & Cross-Platform Appli
 - **AI & Systems**: `LangGraph` · `Multi-Agent Workflows` · `ONNX Runtime Web` · `LLM API Tooling` · `Docker`
 - **Web & Cross-Platform**: `React 19` · `Vite` · `Tailwind CSS` · `PWA` · `Android (Kotlin)` · `Windows (.NET)`
 - **Backend & Networking**: `Supabase` · `Cloudflare Pages` · `WebSocket / TLS` · `Tailscale` · `Caddy`
-
-### Currently Exploring
-
-- Edge embedded vision on ESP32-S3 with ESP-DL
-- Local desktop AI assistants and multi-agent developer workflows
 
 ### Contact
 
