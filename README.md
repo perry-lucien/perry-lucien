@@ -1,5 +1,3 @@
-## 你好，我是 Lianghui Peng（Perry）
-
 关注 **AI Agent 系统编排、全栈 Web 与跨端应用、开发者效率工具**，以及**边缘嵌入式视觉**方向；重视工程可测试性、故障可诊断性与从原型到可部署产品的完整落地。
 
 ### 精选项目
@@ -25,11 +23,13 @@
 - 边缘嵌入式视觉（ESP32-S3 / ESP-DL 轻量级目标与人脸检测）
 - 本地桌面 AI 助理与多 Agent 自动化工程实践
 
+### 联系方式
+
+- Email：[perrylucien666@gmail.com](mailto:perrylucien666@gmail.com)
+
 ---
 
-## Hi, I'm Lianghui Peng (Perry)
-
-Developer focused on **Multi-Agent AI Systems, Full-Stack & Cross-Platform Applications, Developer Tooling**, and **Edge Embedded Vision**. I care about clean architecture, diagnosability, automated testing, and shipping end-to-end working software.
+Developer focused on **Multi-Agent AI Systems, Full-Stack & Cross-Platform Applications, Developer Tooling**, and **Edge Embedded Vision** — emphasizing clean architecture, diagnosability, automated testing, and shipping end-to-end working software.
 
 ### Featured Projects
 
@@ -53,3 +53,7 @@ Developer focused on **Multi-Agent AI Systems, Full-Stack & Cross-Platform Appli
 
 - Edge embedded vision on ESP32-S3 with ESP-DL
 - Local desktop AI assistants and multi-agent developer workflows
+
+### Contact
+
+- Email: [perrylucien666@gmail.com](mailto:perrylucien666@gmail.com)
